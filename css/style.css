@@ -826,3 +826,177 @@ footer img {
 
 }
 }
+
+
+/* =========================================================
+   REDESAIN RESPONSIF PC IMM PANDEGLANG
+   ========================================================= */
+:root{
+ --imm-green:#087f68;--imm-dark:#073f36;--imm-gold:#f5c542;
+ --ink:#172b28;--muted:#647571;--paper:#f5f8f7;--white:#fff;
+ --shadow:0 14px 38px rgba(7,63,54,.10);--radius:20px
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0!important;background:var(--paper)!important;color:var(--ink)!important;
+ font-family:Inter,"Segoe UI",Arial,sans-serif!important;line-height:1.7;overflow-x:hidden}
+img,video,iframe{max-width:100%;height:auto}
+a{transition:all .22s ease}
+.container{width:min(1160px,92%)!important;margin-inline:auto!important}
+/* pita sosial kuning: tautan IG dan WhatsApp benar-benar dapat diklik */
+.medsos{background:var(--imm-gold)!important;color:#25230f!important;padding:9px 0!important}
+.medsos .container,.medsos>div{width:min(1160px,92%)!important;margin:auto!important}
+.medsos ul{display:flex!important;justify-content:flex-end;align-items:center;gap:22px;
+ flex-wrap:wrap;list-style:none;margin:0!important;padding:0!important}
+.medsos h3{margin:0!important;font-size:13px!important;font-weight:700}
+.medsos a{color:#25230f!important;text-decoration:none!important;display:inline-flex;align-items:center;gap:7px}
+.medsos a:hover{color:var(--imm-green)!important}
+.medsos i{font-style:normal}
+.medsos a .fab{font-size:16px}
+/* header dan navigasi */
+header{position:sticky!important;top:0;z-index:1000;background:rgba(255,255,255,.97)!important;
+ box-shadow:0 5px 24px rgba(0,0,0,.07);backdrop-filter:blur(12px);height:auto!important}
+header .container{min-height:76px;display:flex;align-items:center;justify-content:center;gap:18px}
+header h1{display:none}
+header ul{display:flex!important;align-items:center;justify-content:center;gap:5px;
+ flex-wrap:wrap;list-style:none;margin:0!important;padding:10px 0!important}
+header ul li{list-style:none}
+header ul li a{display:block;padding:11px 14px!important;border-radius:999px;color:#27423c!important;
+ font-size:12px!important;font-weight:800;letter-spacing:.35px;text-decoration:none!important}
+header ul li a:hover,header ul li.active a{background:var(--imm-green)!important;color:white!important}
+/* judul halaman */
+.label{background:linear-gradient(115deg,rgba(5,62,52,.96),rgba(8,127,104,.88)),
+ url('../img/imm6.jpeg') center/cover!important;color:#fff!important;padding:54px 0!important;margin:0!important}
+.label .container{width:min(1160px,92%)!important}
+.label h1,.label h2{color:#fff!important;font-size:clamp(24px,4vw,40px)!important;
+ line-height:1.2!important;letter-spacing:.4px;margin:0!important;text-align:left!important;position:static!important}
+.label h2{font-size:clamp(20px,3vw,30px)!important}
+/* isi dan tipografi */
+section{max-width:100%}
+p{color:#52645f}
+.spanduk,.about,.service,.dokumentasi,.content,.main-content{width:min(1160px,92%)!important;
+ margin:52px auto!important}
+.spanduk{background:#fff;padding:clamp(22px,4vw,46px)!important;border-radius:var(--radius);box-shadow:var(--shadow)}
+.spanduk h3{text-align:center;color:var(--imm-green);margin:12px 0 22px}
+.spanduk img{display:block;margin:18px auto;border-radius:18px;max-height:560px;object-fit:contain}
+.spanduk p{font-size:16px;line-height:1.9}
+.section-title h1,.judul h2,.judul h3{color:var(--imm-green)!important}
+.card,.grid-card,.gallery-item,.box,.service .col-4,.content details{
+ background:#fff!important;border:1px solid #e7efec!important;border-radius:18px!important;
+ box-shadow:var(--shadow)!important;overflow:hidden}
+.gallery,.gallery-grid{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:22px!important}
+.gallery-item{transition:transform .25s ease,box-shadow .25s ease}
+.gallery-item:hover{transform:translateY(-5px)}
+.gallery-item img{width:100%;height:245px;object-fit:cover;display:block}
+.caption{padding:18px!important}
+.caption h3{font-size:15px;line-height:1.55;color:var(--ink)}
+.content details{margin:14px 0!important}
+.content summary{background:var(--imm-green)!important;padding:16px 20px!important;color:#fff;
+ cursor:pointer;font-weight:800}
+.lirik{padding:22px!important;white-space:pre-line;line-height:1.9}
+.video video{width:100%;max-width:760px;border-radius:16px;box-shadow:var(--shadow)}
+.video{width:min(760px,100%);margin:0 auto 34px}
+.service .box{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;padding:24px;margin-bottom:25px}
+.service .col-4{padding:22px}
+.service h4{color:var(--imm-green);margin-top:0}
+.service iframe{width:100%!important;min-height:360px;border:0;border-radius:18px;box-shadow:var(--shadow)}
+button,.btn,.btn-baca{border:0;border-radius:999px;background:var(--imm-green);color:#fff;
+ padding:12px 20px;font-weight:700;text-decoration:none;cursor:pointer}
+button:hover,.btn:hover,.btn-baca:hover{background:var(--imm-dark);color:#fff}
+footer{background:var(--imm-dark)!important;color:#e7f4ef!important;padding:36px 0!important;margin-top:70px}
+footer .container{text-align:center}
+footer small{color:#d5e6e0}
+footer h3{font-size:14px;overflow-wrap:anywhere}
+footer a{color:#f5d66e!important;text-decoration:none}
+/* responsif */
+@media(max-width:900px){
+ header .container{padding:10px 0}
+ header ul{gap:2px}
+ header ul li a{font-size:11px!important;padding:9px 10px!important}
+ .gallery,.gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+}
+@media(max-width:640px){
+ .medsos{padding:8px 0!important}
+ .medsos ul{justify-content:center;gap:12px}
+ .medsos h3{font-size:11px!important}
+ header{position:relative!important}
+ header .container{width:100%!important;padding:8px 4%!important}
+ header ul{width:100%;display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}
+ header ul li a{text-align:center;font-size:10px!important;padding:10px 5px!important;
+  background:#f0f6f3;border-radius:9px;line-height:1.35}
+ .label{padding:38px 0!important}
+ .spanduk,.about,.service,.dokumentasi,.content,.main-content{width:92%!important;margin:30px auto!important}
+ .spanduk{padding:20px!important}
+ .spanduk p{font-size:14px}
+ .gallery,.gallery-grid{grid-template-columns:1fr!important;gap:16px!important}
+ .gallery-item img{height:230px}
+ .service .box{grid-template-columns:1fr;padding:15px}
+ .service iframe{min-height:300px}
+ .content{padding:0!important}
+ footer{margin-top:42px!important;padding:28px 12px!important}
+}
+@media(max-width:380px){
+ .medsos ul{gap:9px}
+ .medsos h3{font-size:10px!important}
+ header ul{grid-template-columns:1fr 1fr}
+ .label h1,.label h2{font-size:21px!important}
+}
+
+
+/* =========================================================
+   PERBAIKAN KARTU LOKASI & BERANDA
+   Mengatasi kartu yang menyempit sehingga teks terpotong.
+   ========================================================= */
+.service .container{width:min(1160px,92%)!important;max-width:1160px!important;margin-inline:auto!important}
+.service .box{
+ display:grid!important;
+ grid-template-columns:repeat(3,minmax(0,1fr))!important;
+ width:100%!important;
+ max-width:100%!important;
+ align-items:stretch!important;
+ gap:22px!important;
+ padding:clamp(18px,3vw,30px)!important;
+}
+.service .box>.col-4{
+ display:block!important;
+ float:none!important;
+ width:100%!important;
+ max-width:none!important;
+ min-width:0!important;
+ flex:none!important;
+ margin:0!important;
+ padding:24px!important;
+ height:auto!important;
+ box-sizing:border-box!important;
+ overflow-wrap:anywhere!important;
+ word-break:normal!important;
+}
+.service .box>.col-4 h3,
+.service .box>.col-4 h4,
+.service .box>.col-4 p{
+ width:100%!important;
+ max-width:100%!important;
+ white-space:normal!important;
+ overflow-wrap:anywhere!important;
+ word-break:normal!important;
+}
+.service .box>.col-4 p{
+ font-size:16px!important;
+ line-height:1.8!important;
+ margin:12px 0 0!important;
+}
+.service .box>.col-4 h3{font-size:17px!important}
+.service .box>.col-4 h3 a{overflow-wrap:anywhere!important}
+.service .box>.col-4 img{max-width:100%!important;height:auto!important;object-fit:contain}
+.service iframe{display:block!important;max-width:100%!important}
+.spanduk{width:min(1160px,92%)!important;max-width:1160px!important;margin-inline:auto!important}
+.spanduk h3{max-width:100%;overflow-wrap:anywhere}
+.spanduk p{max-width:100%;overflow-wrap:anywhere}
+@media(max-width:760px){
+ .service .box{grid-template-columns:1fr!important;gap:15px!important;padding:15px!important}
+ .service .box>.col-4{padding:20px!important}
+ .service .box>.col-4 p{font-size:15px!important}
+}
+@media(min-width:761px) and (max-width:1000px){
+ .service .box{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+}
